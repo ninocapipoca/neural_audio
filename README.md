@@ -11,6 +11,7 @@ The plotting helpers additionally require matplotlib, and the MATLAB reference s
 
 ## Key functions
 - `wav2aud` permits the user to produce a spectrogram ('audiogram') in which each row is a time frame and each column represents the average spike count carried by one auditory nerve fiber
+- `wav2aud_batch` runs `wav2aud` on many sounds (WAV files or waveforms) in parallel worker processes. Results are returned in memory if they fit, or otherwise written as they are computed to a single HDF5 file (requires h5py: `pip install "neural-audio[hdf5]"`). Either way they are read the same way, and `load_batch` reopens a saved file
 - `aud2cor` represents auditory information along four dimensions: scale, rate, time and frequency. This outputs a 4D complex-valued array.
 
 ### Important to note

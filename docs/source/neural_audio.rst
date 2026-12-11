@@ -20,6 +20,13 @@ wav2aud
    :undoc-members:
    :show-inheritance:
 
+batch
+-----
+
+.. automodule:: neural_audio.batch
+   :members: wav2aud_batch, load_batch, BatchResult
+   :show-inheritance:
+
 aud2cor
 -------
 
